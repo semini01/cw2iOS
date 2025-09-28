@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>NSUserNotificationUsageDescription</key>
+	<string>EliteStay uses notifications to remind you of bookings and check-in times.</string>
+    <!-- Calendar permission -->
+        <key>NSCalendarsUsageDescription</key>
+        <string>EliteStay needs access to your calendar to add and remind you of your hotel bookings and tour events.</string>
+        
+        <key>NSLocationWhenInUseUsageDescription</key>
+        <string>Your location is needed to calculate travel time.</string>
+        <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+        <string>Your location is needed to show your distance to hotels.</string>
+        <key>NSLocationAlwaysUsageDescription</key>
+        <string>This app uses your location to show nearby hotels.</string>
+
+        <!-- Face ID permission -->
+        <key>NSFaceIDUsageDescription</key>
+        <string>EliteStay uses Face ID for quick and secure login.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+</dict>
+</plist>
